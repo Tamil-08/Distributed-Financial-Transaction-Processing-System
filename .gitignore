@@ -1,0 +1,29 @@
+# Maven build output
+**/target/
+
+# Logs
+*.log
+logs/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# IDE files
+.idea/
+.vscode/
+*.iml
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Backup archives
+*.zip
+
+# Ignore obsolete root-level source backup
+/src/
+
+# Ignore obsolete root-level source backup
+/src/
